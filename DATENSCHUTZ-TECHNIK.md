@@ -17,7 +17,7 @@
 > Die Abschnitte unten beschreiben teils noch den Stand bei Vercel (18.11.2026); wo sie Vercel nennen, gilt jetzt das hier Gesagte.
 
 
-Stand: 18. November 2026 · gehört zur Datenschutzerklärung unter [`docs/datenschutz/index.html`](docs/datenschutz/index.html) (live: https://websitegenerator.bf0.by0.link/datenschutz/)
+Stand: 1. Dezember 2026 · gehört zur Datenschutzerklärung unter [`docs/datenschutz/index.html`](docs/datenschutz/index.html) (live: https://websitegenerator.bf0.by0.link/datenschutz/)
 
 > Diese Datei liegt bewusst im Repo-Root und **nicht** in `docs/`, weil `docs/` das öffentlich ausgelieferte Verzeichnis ist.
 
