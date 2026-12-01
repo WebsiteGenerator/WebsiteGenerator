@@ -22,7 +22,7 @@
     <article class="win paper" aria-labelledby="titel">
       <div class="titlebar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="title">less datenschutz.txt</span></div>
       <div class="sheet">
-        <p class="stamp">Stand: 18. November 2026</p>
+        <p class="stamp">Stand: 1. Dezember 2026</p>
         <h2 id="titel" class="doc-title">Datenschutz&shy;erklärung</h2>
         <p class="lede">Der WebsiteGenerator ist eine statische Seite. Das Skript läuft in deinem Browser, deine Antworten werden nicht an mich geschickt und nirgends gespeichert. Trotzdem fallen beim Aufruf technische Daten an, und dein Browser lädt einige Dinge von anderen Servern. Welche das sind, steht hier.</p>
 
@@ -39,8 +39,8 @@
         </section>
 
         <section>
-          <h3><span class="no">02</span>Hosting bei Vercel und Server-Logs</h3>
-          <p>Die Seite liegt bei Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA. Wenn du sie aufrufst, verarbeitet Vercel technisch notwendige Daten, um sie an deinen Browser auszuliefern und den Betrieb abzusichern:</p>
+          <h3><span class="no">02</span>Hosting bei Cloudflare und Server-Logs</h3>
+          <p>Die Seite liegt bei Cloudflare Pages, einem Dienst der Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA. Cloudflare liefert die Dateien über sein weltweites Netz aus, in der Regel aus einem Rechenzentrum in deiner Nähe (bei Aufrufen aus Deutschland meist Frankfurt am Main). Wenn du sie aufrufst, verarbeitet Cloudflare technisch notwendige Daten, um sie an deinen Browser auszuliefern und den Betrieb abzusichern:</p>
           <ul>
             <li>IP-Adresse und daraus abgeleitetes Land bzw. ungefährer Ort</li>
             <li>Datum und Uhrzeit des Abrufs</li>
@@ -50,8 +50,10 @@
           </ul>
           <p>Das gilt für jede Datei, die von hier geladen wird (Seite, Skript, Stylesheets, Logo), und für die Umleitung von http:// auf https://. Deine Antworten im Generator sind nicht darunter, mit einer Ausnahme, die unter 04 steht.</p>
           <p>Rechtsgrundlage ist mein berechtigtes Interesse, die Seite zuverlässig und sicher auszuliefern (Art. 6 Abs. 1 lit. f DSGVO).</p>
-          <p>Speicherdauer: In meinem Vercel-Konto sind Protokolle je nach Tarif nur kurz einsehbar, zwischen einer Stunde und einem Tag. Wie lange Vercel selbst Protokolle aufbewahrt, legt Vercel fest; nach eigenen Angaben nur so lange, wie es für Betrieb, Sicherheit und gesetzliche Pflichten nötig ist. Ich werte keine Protokolle aus und führe sie nicht mit anderen Daten zusammen.</p>
-          <p>Vercel kann die Daten in den USA und auf Servern weltweit verarbeiten. Vercel ist unter dem EU-US Data Privacy Framework zertifiziert (Art. 45 DSGVO). Mehr dazu im <a href="https://vercel.com/legal/privacy-notice">Datenschutzhinweis von Vercel</a>.</p>
+          <p>Auftragsverarbeitung: Cloudflare verarbeitet diese Daten in meinem Auftrag. Grundlage ist der Auftragsverarbeitungsvertrag von Cloudflare (Data Processing Addendum), der Teil der Nutzungsbedingungen von Cloudflare ist (Art. 28 DSGVO).</p>
+          <p>Speicherdauer: In meinem Cloudflare-Konto sehe ich nur zusammengefasste Zahlen, etwa wie oft die Seite aufgerufen wurde. Einzelne Einträge mit IP-Adresse sehe ich nur, wenn Cloudflare einen Aufruf als möglichen Angriff blockiert oder prüft. Wie lange Cloudflare selbst Protokolle aufbewahrt, legt Cloudflare fest. Ich werte keine Protokolle aus und führe sie nicht mit anderen Daten zusammen.</p>
+          <p>Sicherheitsprüfung: Hält Cloudflare einen Aufruf für einen möglichen Angriff, kann es vorher eine kurze Prüfung im Browser anzeigen und dafür ein technisch notwendiges Cookie setzen. Das ist ohne Einwilligung zulässig (§ 25 Abs. 2 Nr. 2 TDDDG).</p>
+          <p>Cloudflare kann die Daten in den USA und in Rechenzentren weltweit verarbeiten. Cloudflare ist unter dem EU-US Data Privacy Framework zertifiziert; die Übermittlung stützt sich auf den Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Für den Fall, dass dieser wegfällt, enthält der Auftragsverarbeitungsvertrag die EU-Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO). Mehr dazu im <a href="https://www.cloudflare.com/de-de/privacypolicy/">Datenschutzhinweis von Cloudflare</a>.</p>
           <p>Dieselben Dateien sind außerdem über GitHub Pages unter <code>websitegenerator.github.io/WebsiteGenerator</code> erreichbar. Rufst du diese Adresse auf, liefert GitHub Inc. (USA) die Seite aus und verarbeitet dieselben Verbindungsdaten; für GitHub gilt das unter 05 Gesagte.</p>
         </section>
 
@@ -68,7 +70,7 @@
           <ul>
             <li><strong>Bild-Adresse (URL):</strong> Dein Browser ruft das Bild beim jeweiligen Server ab. Dessen Betreiber erhält dabei deine IP-Adresse, deinen User-Agent und als Herkunft die Domain dieser Seite. Wer das ist, bestimmst du mit der Adresse, die du eingibst.</li>
             <li><strong>Bild-Code</strong> (z. B. <code>github</code>) sowie bei Karten- und Social-Media-Bildern jede Eingabe ohne Schrägstrich: Daraus wird eine Adresse bei <code>raw.githubusercontent.com</code>, das Bild kommt also von GitHub (siehe 05).</li>
-            <li><strong>Relativer Pfad</strong> beim Hauptbild (z. B. <code>bild.png</code>): Den sucht dein Browser auf diesem Server. Der Pfad landet dann als aufgerufene Adresse im Server-Log von Vercel (siehe 02), das Bild wird natürlich nicht gefunden.</li>
+            <li><strong>Relativer Pfad</strong> beim Hauptbild (z. B. <code>bild.png</code>): Den sucht dein Browser auf diesem Server. Der Pfad landet dann als aufgerufene Adresse im Server-Log von Cloudflare (siehe 02), das Bild wird natürlich nicht gefunden.</li>
           </ul>
           <p>Das Vorschaubild für Link-Vorschauen (Thumbnail) lädt die Vorschau nicht. Klickst du in der Vorschau auf eine Karte oder ein Social-Media-Symbol, öffnet sich die eingetragene Adresse in einem neuen Tab; dort gilt die Datenschutzerklärung der Zielseite.</p>
           <p>Diese Abrufe passieren nur, weil und wenn du die jeweilige Angabe machst. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (die Vorschau ist die Funktion, die du nutzt), für GitHub zusätzlich lit. f.</p>
@@ -99,7 +101,7 @@
 
         <section>
           <h3><span class="no">09</span>Links und die Terminal-Version</h3>
-          <p>Die Seite verlinkt auf Back from Zero (<code>bf0.by0.link</code>), auf den Quellcode bei GitHub (<code>github.com</code>) und auf die Datenschutzhinweise von Vercel und Google Fonts. Erst wenn du einen Link anklickst, ruft dein Browser die Zielseite auf; dort gilt deren Datenschutzerklärung.</p>
+          <p>Die Seite verlinkt auf Back from Zero (<code>bf0.by0.link</code>), auf den Quellcode bei GitHub (<code>github.com</code>) und auf die Datenschutzhinweise von Cloudflare und Google Fonts. Erst wenn du einen Link anklickst, ruft dein Browser die Zielseite auf; dort gilt deren Datenschutzerklärung.</p>
           <p>Lädst du das Python-Skript herunter und lässt es in deinem Terminal laufen, läuft alles auf deinem Rechner. Das Skript holt nur die Stildatei <code>template.css</code> von <code>raw.githubusercontent.com</code> (GitHub) und speichert die fertige Seite lokal. Bei mir kommt nichts an.</p>
         </section>
 
