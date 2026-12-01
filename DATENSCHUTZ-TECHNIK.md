@@ -1,5 +1,22 @@
 # Datenschutz – technische Dokumentation
 
+> **Umzug am 01.12.2026: Hosting jetzt Cloudflare Pages statt Vercel.** Grund: Im Vercel-Hobby-Tarif gibt es keinen
+> Auftragsverarbeitungsvertrag (Vercel-DPA nur Pro/Enterprise). Neu:
+> - Hoster: Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA (Cloudflare Pages, Git-Integration). Auslieferung über das
+>   weltweite Cloudflare-Netz, aus Deutschland meist Rechenzentrum FRA.
+> - AVV: Cloudflare Self-Serve Subscription Agreement, Abschnitt 6.1, bindet das Cloudflare Data Processing Addendum (DPA, mit EU-SCCs)
+>   per Verweis ein; der kostenlose Tarif ist davon nicht ausgenommen (geprüft 01.12.2026: cloudflare.com/terms, cloudflare.com/cloudflare-customer-dpa, DPA v6.4).
+> - Drittland: Art. 45 DSGVO (Cloudflare nach DPA Abschn. 6.4 unter dem EU-US Data Privacy Framework), hilfsweise SCCs aus dem DPA.
+> - Logs: Im kostenlosen Tarif sieht der Kontoinhaber nur zusammengefasste Analytics; Einzelereignisse mit IP nur bei Sicherheitsereignissen
+>   (blockierte/geprüfte Anfragen). Bei einer Sicherheitsprüfung (Challenge) kann Cloudflare ein technisch notwendiges Cookie setzen.
+>   Am 01.12.2026 setzten die Seiten auf by0.link/fcrw.cc kein Cookie (Header geprüft).
+> - HTTP→HTTPS-Weiterleitung macht Cloudflare. Header kommen aus `_headers` (Cloudflare-Format).
+> - Interne Dateien (`docs/`, `CLAUDE.md`, alles aus `.vercelignore`, `README.md`, `vercel.json`) entfernt der Build-Befehl des Pages-Projekts
+>   aus der Ausgabe (bei Projekten mit Root-Ordner `web/`, `site/`, `docs/` bzw. `dist/` liegen sie ohnehin außerhalb).
+>
+> Die Abschnitte unten beschreiben teils noch den Stand bei Vercel (18.11.2026); wo sie Vercel nennen, gilt jetzt das hier Gesagte.
+
+
 Stand: 18. November 2026 · gehört zur Datenschutzerklärung unter [`docs/datenschutz/index.html`](docs/datenschutz/index.html) (live: https://websitegenerator.bf0.by0.link/datenschutz/)
 
 > Diese Datei liegt bewusst im Repo-Root und **nicht** in `docs/`, weil `docs/` das öffentlich ausgelieferte Verzeichnis ist.
